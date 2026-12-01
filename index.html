@@ -340,12 +340,71 @@ From that tutorial I got to this composition, with a sun moving vertically, and 
 ##Iteration 1
 
 :::images
-![Iteration1.](assets/harmonic-ellipses1.png)
+![Iteration 1](assets/harmonic-ellipses-browser.png)
 :::
 
 Both motion patterns were tracking the mouseY position. I didn't want to change that, but I did want to change the rotation of the moon to take place based on the time function. 
 
+## Iteration 2/3/4
 
+:::images
+
+![Iteration 3](assets/harmonic-ellipses-browser2.png)
+:::
+
+:::images
+![Iteration 3](assets/harmonic-ellipses-browser3.png)
+![Iteration 4](assets/harmonic-ellipses-browser4.png)
+:::
+
+I messed around quite a bit with the rotation of the ellipse (the moon) around the sun. I wanted it to ultimately rotate going behind the sun position, and in a vertical but slightly tilted pattern just to give the ellipse some irregularity. The ellipse is timed to take place based on millis, i believe .45 degrees every 3 seconds or so. 
+
+AI disclaimer: at this point I had claude help me quite a bit by giving it very clear instructions for every micro-change I wanted. I had it explain back to me the code and make sure I knew how to manipulate the variables to shift the motion patterns personally. 
+
+# Setting up the buffer for the noise pattern
+
+:::images
+![Iteration 5](assets/canvas-transparent-buffer.png)
+:::
+
+I wanted a basic transparent buffer to see how the sun and the elliptical moon would look through the ocean. So I started with essentially a blank canvas. 
+
+I then asked claude to create the perlin noise pattern in the oceanbody, and requested that I be able to control the colors of both the ocean body and the noise spots with variables. 
+
+I think the colors here look really cool - kind of like a Lichktenstein... Very bauhaus. I think primaries and these kind of styling are great for learning and have their own beauty about them. They don't allow me to mess around with more organic subtle gradients and color effects, so I moved away from this version. But I have to say, I do love it.
+
+:::images
+![Iteration 6](assets/primary-perlin-ocean.png)
+:::
+
+
+# Glow experiments & color effects
+
+I also added a basic glow effect to the sun and moon. To mess around with color effects, I changed the canvas background color to a dark blue to see how the glow would play more dramatically.
+
+:::images
+![Iteration 7](assets/glow-experiments.png)
+:::
+:::images
+![Iteration 8](assets/glow-experiments2.png)
+:::
+:::images
+![Iteration 9](assets/glow-experiments3.png)
+:::
+
+I finally landed on a complex glow for the sun, and increased the span of the glow to expand almost the full width of the canvas. 
+
+
+My original composition study came from this chalk study. It's still not quite there. The tweaks on the colors and the gradient affects are still significant. And more importantly, I need to integrate the multiple noise scaling & pattern variations across multiple ocean regions like in my last assignment. 
+
+In other words - the quest for the perfect digital sunset continues.
+
+:::images
+![Original study](assets/Ocean-chalk-study.png)
+:::
+:::images
+![Iteration 10](assets/complex-glow-day.png)
+:::
 
 </script>
 
