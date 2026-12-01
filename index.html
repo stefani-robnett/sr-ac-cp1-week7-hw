@@ -317,60 +317,35 @@
 
 ## Introduction
 
-I wanted to make a composition that mimicks the view out into the ocean from the beach. I live in Oceanside, CA - a place I like to say is California's most authentic beach town. The people of oceanside gather around to watch the sunset on a daily basis and use the ocean as their church. Many live in vans, surf as much as possible, and take odd jobs to get by. Like them, I worship the ocean, but I do so while trying to capture its image through painting. If you look deeply enough, you can see a wide spectrum of colors. Somehow, this randomness creates a sense of universal peace.
+I have a confession. I'm still stuck on my ocean composition. Not sure if I'll ever get over it tbh... So here we are on part 2. For our creative prototyping assignment, we're supposed to create a composition using p5.js that has the following qualities: 
 
-I've studied this scene many times through sketches and paintings, looking for patterns in the refraction of the light on the water's serface and through the water itself. However, I've found the limitations of creating a static image of a highly dynamic subject extremely difficult. Artists like monet do this well, creating a suggested motion an dynamism using a spectrum of colors and layered dry on dry brush stroke techniques. 
+- use trigonometric function to describe repeated motion
+- use time function to calculate the interval
+- de-synchronize the to movements from each other to create complex motion rhythm
 
-My idea is, if I can use code to have the core light come through (the sky in a bright turqoise blue), and then set up a series of changing wave sections using perlin noise to create varying light refraction effects, I could learn something about water and light itself. 
+Try to use randomness and/or Perlin noise to create organic shapes.
 
+For this composition, I wanted to make 3 motion elements: a sun, a moon, and a noise pattern in the ocean body. The idea is to have the ocean body on the lower half of the canvas transparent, so that the colors of the sun and the moon shine through. Then the sun will move up and down vertically, while the moon rotates around the sun in a circular motion and tracks the vertical position of the sun. The ocean body will be a noise pattern that is generated using the Perlin noise function in p5.js.
 
-:::images
-![One of my original studies of the ocean using chalk pastels on cardboard. Time of study was sunset.](assets/Ocean-chalk-study.png)
-:::
-
-
-One of my original studies of the ocean using chalk pastels on cardboard. Time of study was sunset.
-
-## Learning and experimentation.
-
-First I started by reading some of the docs on the p5.js website. I new that the perlin noise function is a great way to create a more natural looking randomness. I start messing around with noise functions based on the framecount. 
-
-### Creating canvas buffers for each ocean section
-Each section of the canvas is split into a sky section at the top, a sand section at the bottom, and 3 ocean sections where the noise will build on itself vary between each section. 
-
-This tutorial helped a lot with setting up and seeing the potential of buffers.
+To get started I watched a great codding tutorial just to refresh on my trig. 
 
 :::embed wide
 https://www.youtube.com/watch?v=KUXShW3C9rs
 :::
 
-Here was my initial canvas for setting up my sections. 
+
+
+From that tutorial I got to this composition, with a sun moving vertically, and a small ellipse for the moon moving in a circular pattern. 
+
+##Iteration 1
 
 :::images
-![Initial canvas setup for ocean sections.](assets/canvas-buffer-play.png)
+![Iteration1.](assets/harmonic-ellipses1.png)
 :::
 
-After setting up the buffers, I started to experiment with the noise function and how it could be used to create a more natural looking wave. I found that using the framecount as a variable in the noise function created a nice flowing effect, but it took a lot of experimentation to get the ocean to feel peaceful rather than chaotic. 
+Both motion patterns were tracking the mouseY position. I didn't want to change that, but I did want to change the rotation of the moon to take place based on the time function. 
 
-:::images
-![Chaotic ocean effect.](assets/bw-chaotic-ocean.png)
-:::
 
-I then started adding color to the lines and background to see how the noise functions interacted with one another. I still didn't quite feel like I understood what the noise functions were doing, nor could I predict the composition with a shift in values. 
-
-In the below image I applied primary colors to try and see the lines more clearly. 
-
-:::images
-![Ocean in primary colors.](assets/Noise-primary-ocean.png)
-:::
-
-I really enjoyed how the effect came out. It felt like how the ocean looks when I'm swimming just on the surface with goggles, and I can see both the surface of the water and into the ocean depths. I thought the light refraction here was super neat. But it wasn't the effect I was going for, so I abandoned this composition. I wanted the canvas composition to look more like looking out onto the ocean from the beach, not into the ocean from the water surface.
-
-It was around here that I realized the noise function as creating a sort of vertical lines that were actually waves.
-
-To be honest, I didn't want the noise to look like a series of lines. But I loved the irregular affect that it created on the surface of the ocean between each section buffer. That is one aspect of this composition that I consider a success. 
-
-If I could have spent more time on this project, I would have tried to create an altogether different noise effect using something like [p5.js noise()](https://p5js.org/reference/p5/noise/) to add both the noise affect to the divider of each canvas buffer, but also to create less of a line effect and more of a dotted or filtered shader effect. 
 
 </script>
 
