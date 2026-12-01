@@ -7,11 +7,11 @@ let buffer; // off-screen graphics layer drawn on top of the animation
 // Each color is [red, green, blue] or [red, green, blue, alpha],
 // with every number from 0 to 255. Alpha = opacity (255 = solid).
 // ---------------------------------------------------------------
-let skyColor   = [0, 19, 43]        // canvas background
+let skyColor   = [207, 255, 249]        // canvas background
 let sunColor   = [255, 247, 189]        // yellow ellipse
 let moonColor  = [252, 198, 144]           // red ellipse
 let starColor  = [255, 255, 255]       // white ellipse
-let oceanColor = [5, 143, 255, 104]  // buffer background (204 = ~20% transparent)
+let oceanColor = [49, 181, 165, 104]  // buffer background (204 = ~20% transparent)
 let dotColor   = [99, 5, 0, 204]            // noise dots in the buffer
 
 // ---------------------------------------------------------------
